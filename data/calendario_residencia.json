@@ -131,8 +131,8 @@
     "INSCRIÇÕES": "17/08 a 08/09/2026",
     "TAXA": "R$620",
     "PROVA_OBJETIVA": "18/10/2026",
-    "GABARITO_PRELIMINAR": "19/10/2026",
-    "RESULTADO_FINAL": "08/12/2026"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "CE",
@@ -141,7 +141,7 @@
     "TAXA": "R$350",
     "PROVA_OBJETIVA": "18/10/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "18/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "ES",
@@ -150,7 +150,7 @@
     "TAXA": "R$639",
     "PROVA_OBJETIVA": "18/10/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "22/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -158,8 +158,8 @@
     "INSCRIÇÕES": "09/09 a 13/10/2026",
     "TAXA": "R$500",
     "PROVA_OBJETIVA": "18/10/2026",
-    "GABARITO_PRELIMINAR": "18/10/2026",
-    "RESULTADO_FINAL": "25/11/2026"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "GO",
@@ -168,7 +168,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "23/10/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "01/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "Vários",
@@ -177,7 +177,7 @@
     "TAXA": "R$650 ou R$900",
     "PROVA_OBJETIVA": "24/10/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "04/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RS",
@@ -195,7 +195,7 @@
     "TAXA": "R$470",
     "PROVA_OBJETIVA": "31/10/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "13/11/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "CE",
@@ -204,7 +204,7 @@
     "TAXA": "R$700",
     "PROVA_OBJETIVA": "01/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "até 31/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -212,8 +212,8 @@
     "INSCRIÇÕES": "19/08 a 25/10/2026",
     "TAXA": "R$480",
     "PROVA_OBJETIVA": "01/11/2026",
-    "GABARITO_PRELIMINAR": "01/11/2026",
-    "RESULTADO_FINAL": "04/12/2026"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PR",
@@ -221,8 +221,8 @@
     "INSCRIÇÕES": "03/09 a 05/10/2026",
     "TAXA": "R$625 + taxa COREME",
     "PROVA_OBJETIVA": "01/11/2026",
-    "GABARITO_PRELIMINAR": "até às 12h do dia 02/11/2026",
-    "RESULTADO_FINAL": "até 26/11/2026"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RS",
@@ -230,8 +230,8 @@
     "INSCRIÇÕES": "28/08 a 30/09/2026",
     "TAXA": "R$700",
     "PROVA_OBJETIVA": "01/11/2026",
-    "GABARITO_PRELIMINAR": "04/11/2026",
-    "RESULTADO_FINAL": "25/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RS",
@@ -240,7 +240,7 @@
     "TAXA": "R$850",
     "PROVA_OBJETIVA": "01/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "05/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -248,8 +248,8 @@
     "INSCRIÇÕES": "02/09 a 01/10/2026",
     "TAXA": "R$380",
     "PROVA_OBJETIVA": "01/11/2026",
-    "GABARITO_PRELIMINAR": "01/11/2026",
-    "RESULTADO_FINAL": "22/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -258,7 +258,7 @@
     "TAXA": "R$800",
     "PROVA_OBJETIVA": "01/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "26/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -266,8 +266,8 @@
     "INSCRIÇÕES": "19/08 a 21/09/2026",
     "TAXA": "R$800",
     "PROVA_OBJETIVA": "02/11/2026",
-    "GABARITO_PRELIMINAR": "04/11/2026",
-    "RESULTADO_FINAL": "27/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "ES",
@@ -276,7 +276,7 @@
     "TAXA": "R$500",
     "PROVA_OBJETIVA": "02/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "18/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "ES",
@@ -285,7 +285,7 @@
     "TAXA": "R$500",
     "PROVA_OBJETIVA": "02/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "18/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PR",
@@ -294,7 +294,7 @@
     "TAXA": "R$700",
     "PROVA_OBJETIVA": "06/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "20/11/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PR",
@@ -312,7 +312,7 @@
     "TAXA": "R$320",
     "PROVA_OBJETIVA": "08/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "29/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -321,7 +321,7 @@
     "TAXA": "R$750",
     "PROVA_OBJETIVA": "10/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "12/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -330,7 +330,7 @@
     "TAXA": "R$630R$660R$770",
     "PROVA_OBJETIVA": "15/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "25/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PB",
@@ -339,7 +339,7 @@
     "TAXA": "R$500",
     "PROVA_OBJETIVA": "15/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "22/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -348,7 +348,7 @@
     "TAXA": "R$350",
     "PROVA_OBJETIVA": "16/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "01/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -365,8 +365,8 @@
     "INSCRIÇÕES": "21/09 a 06/11/2026",
     "TAXA": "R$412R$824",
     "PROVA_OBJETIVA": "21/11/2026",
-    "GABARITO_PRELIMINAR": "22/11/2026",
-    "RESULTADO_FINAL": "12/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SE",
@@ -375,7 +375,7 @@
     "TAXA": "R$450",
     "PROVA_OBJETIVA": "21/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "05/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -383,8 +383,8 @@
     "INSCRIÇÕES": "08/09 a 08/10/2026",
     "TAXA": "R$700",
     "PROVA_OBJETIVA": "22/11/2026",
-    "GABARITO_PRELIMINAR": "24/11/2026",
-    "RESULTADO_FINAL": "30/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RS",
@@ -392,8 +392,8 @@
     "INSCRIÇÕES": "09/09 a 19/10/2026",
     "TAXA": "vide edital",
     "PROVA_OBJETIVA": "22/11/2026",
-    "GABARITO_PRELIMINAR": "24/11/2026",
-    "RESULTADO_FINAL": "18/12/2026"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MG",
@@ -402,7 +402,7 @@
     "TAXA": "R$300",
     "PROVA_OBJETIVA": "22/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "28/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MT",
@@ -411,7 +411,7 @@
     "TAXA": "vide edital",
     "PROVA_OBJETIVA": "22/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "16/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PR",
@@ -420,7 +420,7 @@
     "TAXA": "R$900",
     "PROVA_OBJETIVA": "22/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "23/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PB",
@@ -429,7 +429,7 @@
     "TAXA": "R$480",
     "PROVA_OBJETIVA": "22/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "20/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -438,7 +438,7 @@
     "TAXA": "R$700",
     "PROVA_OBJETIVA": "22/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "12/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SE",
@@ -447,7 +447,7 @@
     "TAXA": "R$450",
     "PROVA_OBJETIVA": "22/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "14/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -456,7 +456,7 @@
     "TAXA": "R$500",
     "PROVA_OBJETIVA": "22/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "28/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "ES",
@@ -465,7 +465,7 @@
     "TAXA": "R$650",
     "PROVA_OBJETIVA": "22/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "22/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "ES",
@@ -474,7 +474,7 @@
     "TAXA": "–",
     "PROVA_OBJETIVA": "23/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "08/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "ES",
@@ -483,7 +483,7 @@
     "TAXA": "R$400",
     "PROVA_OBJETIVA": "23/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "21/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -492,7 +492,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "24/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "11/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -501,7 +501,7 @@
     "TAXA": "R$950",
     "PROVA_OBJETIVA": "24/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "29/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -510,7 +510,7 @@
     "TAXA": "R$700",
     "PROVA_OBJETIVA": "25/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "18/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -519,7 +519,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "26/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "13/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RS",
@@ -546,7 +546,7 @@
     "TAXA": "R$650",
     "PROVA_OBJETIVA": "27/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "12/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -555,7 +555,7 @@
     "TAXA": "R$400",
     "PROVA_OBJETIVA": "27/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "04/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -572,8 +572,8 @@
     "INSCRIÇÕES": "23 e 24/11/2026",
     "TAXA": "R$720",
     "PROVA_OBJETIVA": "27/11/2026",
-    "GABARITO_PRELIMINAR": "30/11/2026",
-    "RESULTADO_FINAL": "03/12/2026"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -591,7 +591,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "28/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "18/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -599,8 +599,8 @@
     "INSCRIÇÕES": "08/09 a 08/10/2026",
     "TAXA": "R$650",
     "PROVA_OBJETIVA": "28/11/2026",
-    "GABARITO_PRELIMINAR": "02/12/2026",
-    "RESULTADO_FINAL": "19/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -608,8 +608,8 @@
     "INSCRIÇÕES": "20/10 a 03/11/2026",
     "TAXA": "R$550",
     "PROVA_OBJETIVA": "28/11/2026",
-    "GABARITO_PRELIMINAR": "30/11/2026",
-    "RESULTADO_FINAL": "20/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "GO",
@@ -618,7 +618,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "28/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "04/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PR",
@@ -627,7 +627,7 @@
     "TAXA": "R$650",
     "PROVA_OBJETIVA": "28/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "11/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -645,7 +645,7 @@
     "TAXA": "R$550",
     "PROVA_OBJETIVA": "29/11/2026 (AD)06/12/2026(R+)",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "18/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "GO",
@@ -654,7 +654,7 @@
     "TAXA": "R$525",
     "PROVA_OBJETIVA": "29/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "01/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "BA",
@@ -663,7 +663,7 @@
     "TAXA": "R$755,60",
     "PROVA_OBJETIVA": "29/11/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "15/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -671,8 +671,8 @@
     "INSCRIÇÕES": "07/10 a 03/11/2026",
     "TAXA": "R$726,00",
     "PROVA_OBJETIVA": "29/11/2026",
-    "GABARITO_PRELIMINAR": "29/11/2026",
-    "RESULTADO_FINAL": "04/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PB",
@@ -680,8 +680,8 @@
     "INSCRIÇÕES": "16/10 a 04/11/2026",
     "TAXA": "R$500",
     "PROVA_OBJETIVA": "29/11/2026",
-    "GABARITO_PRELIMINAR": "01/12/2026",
-    "RESULTADO_FINAL": "20/12/2026"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -690,7 +690,7 @@
     "TAXA": "vide edital",
     "PROVA_OBJETIVA": "02/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "22/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -699,7 +699,7 @@
     "TAXA": "R$200",
     "PROVA_OBJETIVA": "03/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "Até 02/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PR",
@@ -716,8 +716,8 @@
     "INSCRIÇÕES": "05/10 a 04/11/2026",
     "TAXA": "R$680",
     "PROVA_OBJETIVA": "05/12/2026",
-    "GABARITO_PRELIMINAR": "07/12/2026",
-    "RESULTADO_FINAL": "17/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -725,8 +725,8 @@
     "INSCRIÇÕES": "07 a 26/10/2026",
     "TAXA": "R$800",
     "PROVA_OBJETIVA": "05/12/2026",
-    "GABARITO_PRELIMINAR": "08/12/2026",
-    "RESULTADO_FINAL": "16/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -735,7 +735,7 @@
     "TAXA": "R$870",
     "PROVA_OBJETIVA": "05/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "Até 20/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -743,8 +743,8 @@
     "INSCRIÇÕES": "12 a 22/11/2026",
     "TAXA": "R$1.200",
     "PROVA_OBJETIVA": "05/12/2026",
-    "GABARITO_PRELIMINAR": "07/12/2026, após as 14h",
-    "RESULTADO_FINAL": "21/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "DF",
@@ -753,7 +753,7 @@
     "TAXA": "R$300",
     "PROVA_OBJETIVA": "06/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "03/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -771,7 +771,7 @@
     "TAXA": "R$220",
     "PROVA_OBJETIVA": "06/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "26/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MA",
@@ -780,7 +780,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "06/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "28/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -788,8 +788,8 @@
     "INSCRIÇÕES": "06 a 28/10/2026",
     "TAXA": "R$620",
     "PROVA_OBJETIVA": "06/12/2026",
-    "GABARITO_PRELIMINAR": "07/12/2026",
-    "RESULTADO_FINAL": "11/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -798,7 +798,7 @@
     "TAXA": "vide edital",
     "PROVA_OBJETIVA": "06/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "17/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MT",
@@ -807,7 +807,7 @@
     "TAXA": "R$550",
     "PROVA_OBJETIVA": "06/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "18/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PI",
@@ -816,7 +816,7 @@
     "TAXA": "R$400",
     "PROVA_OBJETIVA": "06/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "20/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RR",
@@ -824,8 +824,8 @@
     "INSCRIÇÕES": "26/10 a 13/11/2026",
     "TAXA": "R$1.000",
     "PROVA_OBJETIVA": "06/12/2026",
-    "GABARITO_PRELIMINAR": "07/12/2026",
-    "RESULTADO_FINAL": "20/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -834,7 +834,7 @@
     "TAXA": "R$700",
     "PROVA_OBJETIVA": "08/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "16/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -843,7 +843,7 @@
     "TAXA": "R$870",
     "PROVA_OBJETIVA": "08/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "02/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -851,8 +851,8 @@
     "INSCRIÇÕES": "09 a 27/10/2026",
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "08/12/2026",
-    "GABARITO_PRELIMINAR": "09/12/2026",
-    "RESULTADO_FINAL": "27/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MT",
@@ -861,7 +861,7 @@
     "TAXA": "R$400",
     "PROVA_OBJETIVA": "08/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "22/12/2026"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -870,7 +870,7 @@
     "TAXA": "–",
     "PROVA_OBJETIVA": "08/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "08/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -879,7 +879,7 @@
     "TAXA": "R$500",
     "PROVA_OBJETIVA": "10/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "21/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "NAC",
@@ -888,7 +888,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "11/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "05/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "DF",
@@ -915,7 +915,7 @@
     "TAXA": "R$590",
     "PROVA_OBJETIVA": "12/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "22/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RO",
@@ -923,8 +923,8 @@
     "INSCRIÇÕES": "26/10 a 30/11/2026",
     "TAXA": "R$200",
     "PROVA_OBJETIVA": "12/12/2026",
-    "GABARITO_PRELIMINAR": "21/12/2026",
-    "RESULTADO_FINAL": "29/12/2026"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -933,7 +933,7 @@
     "TAXA": "R$900",
     "PROVA_OBJETIVA": "12/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "15/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -951,7 +951,7 @@
     "TAXA": "R$550",
     "PROVA_OBJETIVA": "13/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "03/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -969,7 +969,7 @@
     "TAXA": "R$650",
     "PROVA_OBJETIVA": "13/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "11/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -977,8 +977,8 @@
     "INSCRIÇÕES": "03 a 19/11/2026",
     "TAXA": "R$300",
     "PROVA_OBJETIVA": "13/12/2026",
-    "GABARITO_PRELIMINAR": "15/12/2026",
-    "RESULTADO_FINAL": "15/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "NAC",
@@ -996,7 +996,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "13/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "29/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -1005,7 +1005,7 @@
     "TAXA": "R$350",
     "PROVA_OBJETIVA": "13/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "22/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1014,7 +1014,7 @@
     "TAXA": "R$580",
     "PROVA_OBJETIVA": "14/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "05/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "CE",
@@ -1022,8 +1022,8 @@
     "INSCRIÇÕES": "15 a 29/11/2026",
     "TAXA": "R$880",
     "PROVA_OBJETIVA": "14/12/2026",
-    "GABARITO_PRELIMINAR": "14/12/2026, após as 14h",
-    "RESULTADO_FINAL": "05/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -1184,8 +1184,8 @@
     "INSCRIÇÕES": "16 a 25/11/2026",
     "TAXA": "R$400",
     "PROVA_OBJETIVA": "07/01/2027",
-    "GABARITO_PRELIMINAR": "15/01/2027",
-    "RESULTADO_FINAL": "02/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1203,7 +1203,7 @@
     "TAXA": "R$750",
     "PROVA_OBJETIVA": "09/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "02/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1212,7 +1212,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "09/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "17/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1220,8 +1220,8 @@
     "INSCRIÇÕES": "12/11 a 22/12/2026",
     "TAXA": "R$1.200",
     "PROVA_OBJETIVA": "09/01/2027",
-    "GABARITO_PRELIMINAR": "07/12/2026, após as 14h",
-    "RESULTADO_FINAL": "21/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "CE",
@@ -1230,7 +1230,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "09/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "29/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1239,7 +1239,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "09 e 10/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "17/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1247,8 +1247,8 @@
     "INSCRIÇÕES": "20/09 a 27/12/2026",
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "10/01/2027",
-    "GABARITO_PRELIMINAR": "11/01/2027",
-    "RESULTADO_FINAL": "15/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1257,7 +1257,7 @@
     "TAXA": "R$695",
     "PROVA_OBJETIVA": "10/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "12/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1266,7 +1266,7 @@
     "TAXA": "R$490",
     "PROVA_OBJETIVA": "10/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "20/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "AM",
@@ -1274,8 +1274,8 @@
     "INSCRIÇÕES": "10 a 30/11/2026",
     "TAXA": "R$450",
     "PROVA_OBJETIVA": "10/01/2027",
-    "GABARITO_PRELIMINAR": "10/01/2027",
-    "RESULTADO_FINAL": "18/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MT",
@@ -1292,8 +1292,8 @@
     "INSCRIÇÕES": "16/11 a 07/12/2026",
     "TAXA": "vide edital",
     "PROVA_OBJETIVA": "10/01/2027",
-    "GABARITO_PRELIMINAR": "11/01/2027",
-    "RESULTADO_FINAL": "05/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MG",
@@ -1301,8 +1301,8 @@
     "INSCRIÇÕES": "09 a 23/11/2026",
     "TAXA": "gratuita",
     "PROVA_OBJETIVA": "10/01/2027",
-    "GABARITO_PRELIMINAR": "12/01/2027",
-    "RESULTADO_FINAL": "22/01/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1311,7 +1311,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "12/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "18/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PR",
@@ -1320,7 +1320,7 @@
     "TAXA": "R$800",
     "PROVA_OBJETIVA": "12/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "até 11/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SC",
@@ -1328,8 +1328,8 @@
     "INSCRIÇÕES": "21/11/2026 a 03/01/2027",
     "TAXA": "R$580",
     "PROVA_OBJETIVA": "12/01/2027",
-    "GABARITO_PRELIMINAR": "22/01/2027",
-    "RESULTADO_FINAL": "18/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1338,7 +1338,7 @@
     "TAXA": "R$550",
     "PROVA_OBJETIVA": "13/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "19/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1346,8 +1346,8 @@
     "INSCRIÇÕES": "1º a 28/12/2026",
     "TAXA": "R$450",
     "PROVA_OBJETIVA": "13/01/2027",
-    "GABARITO_PRELIMINAR": "14/01/2027",
-    "RESULTADO_FINAL": "12/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1356,7 +1356,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "14/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "18/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1365,7 +1365,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "15/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "01/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1383,7 +1383,7 @@
     "TAXA": "R$763,25",
     "PROVA_OBJETIVA": "16/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "até 27/01/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1392,7 +1392,7 @@
     "TAXA": "R$650",
     "PROVA_OBJETIVA": "16/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "05/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1400,8 +1400,8 @@
     "INSCRIÇÕES": "20/11/2026 a 03/01/2027",
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "16/01/2027",
-    "GABARITO_PRELIMINAR": "18/01/2027",
-    "RESULTADO_FINAL": "19/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PB",
@@ -1409,8 +1409,8 @@
     "INSCRIÇÕES": "23/11 a 16/12/2026",
     "TAXA": "R$480",
     "PROVA_OBJETIVA": "16/01/2027",
-    "GABARITO_PRELIMINAR": "18/01/2027",
-    "RESULTADO_FINAL": "01/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MT",
@@ -1446,7 +1446,7 @@
     "TAXA": "R$450",
     "PROVA_OBJETIVA": "17/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "19/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "AL",
@@ -1455,7 +1455,7 @@
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "17/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "17/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MT",
@@ -1464,7 +1464,7 @@
     "TAXA": "R$750",
     "PROVA_OBJETIVA": "17/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "06/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MT",
@@ -1482,7 +1482,7 @@
     "TAXA": "R$750",
     "PROVA_OBJETIVA": "17/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "20/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1491,7 +1491,7 @@
     "TAXA": "R$750",
     "PROVA_OBJETIVA": "17/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "06/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1500,7 +1500,7 @@
     "TAXA": "R$700",
     "PROVA_OBJETIVA": "17/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "17/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -1517,8 +1517,8 @@
     "INSCRIÇÕES": "23/11 a 18/12/2026",
     "TAXA": "R$750",
     "PROVA_OBJETIVA": "17/01/2027",
-    "GABARITO_PRELIMINAR": "18/01/2027",
-    "RESULTADO_FINAL": "06/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "GO",
@@ -1526,8 +1526,8 @@
     "INSCRIÇÕES": "28/10 a 23/12/2026",
     "TAXA": "R$330",
     "PROVA_OBJETIVA": "17/01/2027",
-    "GABARITO_PRELIMINAR": "18/01/2027, a partir das 15h",
-    "RESULTADO_FINAL": "25/01/2027, após as 15h"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1535,8 +1535,8 @@
     "INSCRIÇÕES": "28/10 a 01/12/2026",
     "TAXA": "R$750",
     "PROVA_OBJETIVA": "17/01/2027",
-    "GABARITO_PRELIMINAR": "18/01/2027",
-    "RESULTADO_FINAL": "06/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PA",
@@ -1544,8 +1544,8 @@
     "INSCRIÇÕES": "13 a 26/11/2026",
     "TAXA": "R$500",
     "PROVA_OBJETIVA": "17/01/2027",
-    "GABARITO_PRELIMINAR": "18/01/2027",
-    "RESULTADO_FINAL": "19/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "MT",
@@ -1553,8 +1553,8 @@
     "INSCRIÇÕES": "22/11/2026 a 03/01/2027",
     "TAXA": "R$600",
     "PROVA_OBJETIVA": "17/01/2027",
-    "GABARITO_PRELIMINAR": "18/01/2027",
-    "RESULTADO_FINAL": "18/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "RJ",
@@ -1562,8 +1562,8 @@
     "INSCRIÇÕES": "10/11 a 01/12/2026",
     "TAXA": "R$750",
     "PROVA_OBJETIVA": "17/01/2027",
-    "GABARITO_PRELIMINAR": "18/01/2027",
-    "RESULTADO_FINAL": "06/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "AC",
@@ -1572,7 +1572,7 @@
     "TAXA": "R$900",
     "PROVA_OBJETIVA": "17/01/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "10/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PR",
@@ -1580,8 +1580,8 @@
     "INSCRIÇÕES": "27/11 a 26/12/2026",
     "TAXA": "vide edital",
     "PROVA_OBJETIVA": "17/01/2027",
-    "GABARITO_PRELIMINAR": "18/01/2027",
-    "RESULTADO_FINAL": "18/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1770,7 +1770,7 @@
     "TAXA": "R$650",
     "PROVA_OBJETIVA": "12/02/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "24/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
@@ -1779,7 +1779,7 @@
     "TAXA": "R$850",
     "PROVA_OBJETIVA": "13/02/2027",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "25/02/2027"
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "PR",
@@ -1787,8 +1787,8 @@
     "INSCRIÇÕES": "26/11/2026 a 01/02/2027",
     "TAXA": "vide edital",
     "PROVA_OBJETIVA": "13/02/2027",
-    "GABARITO_PRELIMINAR": "13/02/2027",
-    "RESULTADO_FINAL": "23/02/2027"
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
   },
   {
     "UF": "SP",
