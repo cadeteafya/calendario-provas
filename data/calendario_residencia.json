@@ -937,12 +937,12 @@
   },
   {
     "UF": "SP",
-    "INSTITUIÇÃO": "Santa Casa de Assis",
+    "INSTITUIÇÃO": "Santa Casa de Assis (Oftalmologia)",
     "INSCRIÇÕES": "29/10 a 29/11/2026",
     "TAXA": "R$900",
     "PROVA_OBJETIVA": "12/12/2026",
     "GABARITO_PRELIMINAR": "-",
-    "RESULTADO_FINAL": "19/01/2027"
+    "RESULTADO_FINAL": "12/02/2027"
   },
   {
     "UF": "PR",
@@ -1233,6 +1233,15 @@
     "RESULTADO_FINAL": "29/01/2027"
   },
   {
+    "UF": "PB",
+    "INSTITUIÇÃO": "Prefeitura de Patos",
+    "INSCRIÇÕES": "16/11 a 07/12/2026",
+    "TAXA": "vide edital",
+    "PROVA_OBJETIVA": "09/01/2027",
+    "GABARITO_PRELIMINAR": "11/01/2027",
+    "RESULTADO_FINAL": "05/02/2027"
+  },
+  {
     "UF": "SP",
     "INSTITUIÇÃO": "Hospital IGESP",
     "INSCRIÇÕES": "13/09 a 27/12/2026",
@@ -1285,15 +1294,6 @@
     "PROVA_OBJETIVA": "10/01/2027",
     "GABARITO_PRELIMINAR": "10/01/2027, após as 18h",
     "RESULTADO_FINAL": "-"
-  },
-  {
-    "UF": "PB",
-    "INSTITUIÇÃO": "Prefeitura de Patos",
-    "INSCRIÇÕES": "16/11 a 07/12/2026",
-    "TAXA": "vide edital",
-    "PROVA_OBJETIVA": "10/01/2027",
-    "GABARITO_PRELIMINAR": "11/01/2027",
-    "RESULTADO_FINAL": "05/02/2027"
   },
   {
     "UF": "MG",
@@ -1375,6 +1375,24 @@
     "PROVA_OBJETIVA": "15/01/2027",
     "GABARITO_PRELIMINAR": "-",
     "RESULTADO_FINAL": "-"
+  },
+  {
+    "UF": "SP",
+    "INSTITUIÇÃO": "Santa Casa de Assis (Anestesiologia)",
+    "INSCRIÇÕES": "02/12/2026 a10/01/2027",
+    "TAXA": "R$700",
+    "PROVA_OBJETIVA": "15/01/2027",
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "12/02/2027"
+  },
+  {
+    "UF": "PA",
+    "INSTITUIÇÃO": "IEPPA",
+    "INSCRIÇÕES": "11/12/2026 a 05/01/2027",
+    "TAXA": "R$700",
+    "PROVA_OBJETIVA": "15/01/2027",
+    "GABARITO_PRELIMINAR": "15/01/2027",
+    "RESULTADO_FINAL": "03/02/2027"
   },
   {
     "UF": "SP",
