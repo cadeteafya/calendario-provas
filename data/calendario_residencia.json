@@ -1369,6 +1369,15 @@
   },
   {
     "UF": "SP",
+    "INSTITUIÇÃO": "FAI Adamantina",
+    "INSCRIÇÕES": "24/12/2026 a 03/01/2027",
+    "TAXA": "R$ 600",
+    "PROVA_OBJETIVA": "14/01/2027",
+    "GABARITO_PRELIMINAR": "14 e 15/01/2027",
+    "RESULTADO_FINAL": "18/02/2027"
+  },
+  {
+    "UF": "SP",
     "INSTITUIÇÃO": "HUSF",
     "INSCRIÇÕES": "15/10 a 23/11/2026",
     "TAXA": "R$600",
@@ -1474,6 +1483,15 @@
     "PROVA_OBJETIVA": "16/01/2027",
     "GABARITO_PRELIMINAR": "-",
     "RESULTADO_FINAL": "-"
+  },
+  {
+    "UF": "PI",
+    "INSTITUIÇÃO": "Hospital Marques Basto",
+    "INSCRIÇÕES": "10 a 30/12/2026",
+    "TAXA": "R$ 600",
+    "PROVA_OBJETIVA": "17/01/2027",
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "05/02/2027"
   },
   {
     "UF": "SP",
@@ -1674,6 +1692,24 @@
     "RESULTADO_FINAL": "-"
   },
   {
+    "UF": "RJ",
+    "INSTITUIÇÃO": "SMS-Maricá",
+    "INSCRIÇÕES": "28 a 31/12/2026",
+    "TAXA": "–",
+    "PROVA_OBJETIVA": "17/01/2027",
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "-"
+  },
+  {
+    "UF": "SP",
+    "INSTITUIÇÃO": "São Leopoldo Mandic",
+    "INSCRIÇÕES": "19/12/2026 a 08/01/2027",
+    "TAXA": "R$700",
+    "PROVA_OBJETIVA": "17/01/2027",
+    "GABARITO_PRELIMINAR": "18/01/2027",
+    "RESULTADO_FINAL": "10/02/2027"
+  },
+  {
     "UF": "PR",
     "INSTITUIÇÃO": "Hospital de Olhos do Paraná",
     "INSCRIÇÕES": "28/09 a 20/11/2026",
@@ -1755,6 +1791,15 @@
     "RESULTADO_FINAL": "12/02/2027"
   },
   {
+    "UF": "SPRJ",
+    "INSTITUIÇÃO": "RESIMED",
+    "INSCRIÇÕES": "04/12/2026 a 19/01/2027",
+    "TAXA": "R$ 550",
+    "PROVA_OBJETIVA": "24/01/2027",
+    "GABARITO_PRELIMINAR": "-",
+    "RESULTADO_FINAL": "15/02/2027"
+  },
+  {
     "UF": "SP",
     "INSTITUIÇÃO": "Hospital Santa Virgínia",
     "INSCRIÇÕES": "15/12/2026 a 13/01/2027",
@@ -1810,12 +1855,30 @@
   },
   {
     "UF": "RJ",
+    "INSTITUIÇÃO": "Hospital Pasteur – Amil Total Care",
+    "INSCRIÇÕES": "04 a 20/01/2027",
+    "TAXA": "R$500",
+    "PROVA_OBJETIVA": "24/01/2027",
+    "GABARITO_PRELIMINAR": "24/01/2027, após as 19h",
+    "RESULTADO_FINAL": "18/02/2027"
+  },
+  {
+    "UF": "RJ",
     "INSTITUIÇÃO": "CEPOA",
     "INSCRIÇÕES": "30/08/2026 a 10/01/2027",
     "TAXA": "R$700",
     "PROVA_OBJETIVA": "25/01/2027",
     "GABARITO_PRELIMINAR": "-",
     "RESULTADO_FINAL": "04/02/2027"
+  },
+  {
+    "UF": "SP",
+    "INSTITUIÇÃO": "Beneficência Portuguesa de Santos",
+    "INSCRIÇÕES": "30/12/2026 a 13/01/2027",
+    "TAXA": "R$600",
+    "PROVA_OBJETIVA": "25 e 26/01/2027",
+    "GABARITO_PRELIMINAR": "26/01/2027, após as 16h",
+    "RESULTADO_FINAL": "24/02/2027"
   },
   {
     "UF": "PB",
@@ -1861,6 +1924,15 @@
     "PROVA_OBJETIVA": "31/01/2027",
     "GABARITO_PRELIMINAR": "-",
     "RESULTADO_FINAL": "-"
+  },
+  {
+    "UF": "MS",
+    "INSTITUIÇÃO": "SMS-Ponta Porã",
+    "INSCRIÇÕES": "10/12/2026 a 10/01/2027",
+    "TAXA": "R$400",
+    "PROVA_OBJETIVA": "31/01/2027",
+    "GABARITO_PRELIMINAR": "03/02/2027",
+    "RESULTADO_FINAL": "16/02/2027"
   },
   {
     "UF": "SP",
